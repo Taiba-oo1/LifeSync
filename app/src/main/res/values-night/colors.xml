@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="sage">#263B32</color>
+    <color name="misty_blue">#263747</color>
+    <color name="soft_cream">#202923</color>
+    <color name="muted_green">#526B60</color>
+    <color name="forest_green">#C2D8CC</color>
+    <color name="text_dark">#F0F3EF</color>
+    <color name="text_grey">#B5C0B9</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="error_red">#FF8585</color>
+</resources>
+
+
+

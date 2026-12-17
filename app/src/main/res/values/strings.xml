@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LifeSync</string>
+    <string name="welcome">Welcome to LifeSync</string>
+    <string name="app_tagline">Organize your day, improve your life.</string>
+
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="logout">Logout</string>
+    <string name="email">Email Address</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="reset_password">Reset Password</string>
+    <string name="full_name">Full Name</string>
+
+    <string name="dashboard">Dashboard</string>
+    <string name="tasks">Tasks</string>
+    <string name="habits">Habits</string>
+    <string name="goals">Goals</string>
+    <string name="profile">Profile</string>
+    <string name="about">About LifeSync</string>
+
+    <string name="your_activities">Your Activities</string>
+    <string name="add_item">Add New Item</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+</resources>
